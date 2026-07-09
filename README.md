@@ -1,4 +1,4 @@
-# DiverSSe
+# S-DiverSe
 
 **S-DiverSe: Spanish Diverse Speech**
 
